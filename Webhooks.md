@@ -107,5 +107,47 @@ public class MatterPayload : IWebhookPayloadData
     /// </summary>
     public string Description { get; set; }
 }
-```
 
+public enum MatterStatusType
+{
+    Draft = -2,
+    Pending = -1,
+    NotStarted = 0,
+    InProgress = 1,
+    AwaitingAction = 2,
+    Completed = 3,
+    Cancelled = 4,
+    Rejected = 5
+}
+```
+#### Example Payload
+```
+{
+  "id": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+  "event": "Matter.Created",
+  "createdUtc": "2025-12-16T14:30:00Z",
+  "version": "1.0",
+  "data": {
+    "number": 12345,
+    "name": "Corporate Merger - Acme Inc.",
+    "managerId": "a1b2c3d4-5e6f-7g8h-9i0j-k1l2m3n4o5p6",
+    "status": "0",
+    "group": {
+      "id": "7f8e9d0c-1b2a-3c4d-5e6f-7g8h9i0j1k2l",
+      "value": "Corporate Law"
+    },
+    "division": {
+      "id": "8a9b0c1d-2e3f-4g5h-6i7j-8k9l0m1n2o3p",
+      "value": "Commercial Division"
+    },
+    "category": {
+      "id": "9b0c1d2e-3f4g-5h6i-7j8k-9l0m1n2o3p4q",
+      "value": "Mergers & Acquisitions"
+    },
+    "dateCreated": "2025-12-16T14:30:00Z",
+    "dateReceived": "2025-12-15T14:30:00Z",
+    "dateRequired": "2026-03-15T14:30:00Z",
+    "description": "Handle all legal aspects of the merger between Client Corp and Acme Inc."
+  }
+}
+```
