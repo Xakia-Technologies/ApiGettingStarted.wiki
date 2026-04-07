@@ -1,5 +1,3 @@
-# Public API Rate Limiting
-
 ## Overview
 
 The Xakia Public API enforces rate limiting on requests made by API Clients. The rate limit is applied **per location**. All API Clients associated with the same Xakia location share a single quota.
