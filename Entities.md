@@ -38,7 +38,13 @@ Get the locations DMS providers contract to retrieve the DMS provider Id. This i
 `GET /v2/dms/{dmsProviderId}/matter/{matterId}/documents`
 
 ### Get the document blob
+
 `GET /v2/dms/{dmsProviderId}/matter/{matterId}/document/{documentId}`
+
+
+### Get a contract document
+
+`GET /v2/dms/{dmsProviderId}/contract2/{contractId}/document/{documentId}`
 
 
 See Swagger definition for all operations.
