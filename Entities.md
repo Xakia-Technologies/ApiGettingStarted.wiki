@@ -42,7 +42,7 @@ Get the locations DMS providers contract to retrieve the DMS provider Id. This i
 `GET /v2/dms/{dmsProviderId}/matter/{matterId}/document/{documentId}`
 
 
-### Get a contract document
+### Get a contract document blob
 
 `GET /v2/dms/{dmsProviderId}/contract2/{contractId}/document/{documentId}`
 
